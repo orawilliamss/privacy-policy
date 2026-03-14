@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebPlix – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f7fa;
+      color: #1e293b;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+      padding: 48px 24px 40px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .header-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 16px;
+      margin-bottom: 16px;
+    }
+
+    .header-icon svg {
+      width: 34px;
+      height: 34px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-top: 14px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
+      padding: 36px 40px;
+      margin-bottom: 20px;
+    }
+
+    .card:last-child { margin-bottom: 0; }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      background: #eff6ff;
+      color: #3b82f6;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    ul li {
+      font-size: 0.925rem;
+      color: #475569;
+      padding-left: 22px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #3b82f6;
+      opacity: 0.5;
+    }
+
+    .highlight-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      color: #166534;
+      font-weight: 500;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .highlight-box svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 1px;
+      color: #16a34a;
+    }
+
+    .warning-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      color: #1e40af;
+      font-weight: 500;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .warning-box svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+    }
+
+    .perm-table tr {
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .perm-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .perm-table td {
+      padding: 10px 8px;
+      font-size: 0.9rem;
+      vertical-align: top;
+    }
+
+    .perm-table td:first-child {
+      width: 160px;
+      font-weight: 600;
+      color: #3b82f6;
+      font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.82rem;
+      padding-top: 12px;
+    }
+
+    .perm-table td:last-child {
+      color: #475569;
+    }
+
+    code {
+      background: #f1f5f9;
+      color: #3b82f6;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.85em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+    }
+
+    footer strong { color: #64748b; }
+
+    @media (max-width: 600px) {
+      .card { padding: 24px 20px; }
+      header h1 { font-size: 1.6rem; }
+      .perm-table td:first-child { width: 120px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+      <circle cx="12" cy="13" r="4"/>
+    </svg>
+  </div>
+  <h1>WebPlix</h1>
+  <p>Screenshot &amp; Annotate for Chrome</p>
+  <div class="badge">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    Privacy Policy
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- 1. Introduction -->
+  <div class="card">
+    <h2><span class="section-number">1</span>Introduction</h2>
+    <p>WebPlix is a Chrome browser extension for capturing, editing, and exporting screenshots of web pages. This Privacy Policy explains what data the extension handles, how it is stored, and your rights as a user.</p>
+  </div>
+
+  <!-- 2. Data Collection -->
+  <div class="card">
+    <h2><span class="section-number">2</span>Data Collection</h2>
+    <div class="highlight-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      WebPlix does NOT collect any personal data.
+    </div>
+    <p>The extension operates entirely offline and makes zero network requests. No data is transmitted to external servers, APIs, or third parties — ever.</p>
+  </div>
+
+  <!-- 3. Data Stored Locally -->
+  <div class="card">
+    <h2><span class="section-number">3</span>Data Stored Locally</h2>
+    <div class="warning-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      All data is stored exclusively in your browser's local storage (<code>chrome.storage.local</code>) and never leaves your device.
+    </div>
+    <p>The following data is stored:</p>
+    <ul>
+      <li><strong>Screenshot thumbnails</strong> — compressed preview images (320px wide) of your captures, stored until you delete them or the history limit (200 entries) is reached</li>
+      <li><strong>Screenshot metadata</strong> — page URL, page title, capture date/time, image dimensions, file size, and image format for each screenshot</li>
+      <li><strong>User settings</strong> — your preferences: theme, language, default image format, JPEG quality, auto-copy toggle, auto-open editor toggle, and filename template</li>
+    </ul>
+    <p style="margin-top: 14px;">Full-resolution screenshots are not stored in the extension. They are available for immediate download or clipboard copy at the time of capture.</p>
+  </div>
+
+  <!-- 4. Data NOT Collected -->
+  <div class="card">
+    <h2><span class="section-number">4</span>Data NOT Collected</h2>
+    <p>WebPlix does not collect, access, or process:</p>
+    <ul>
+      <li>Personal information (name, email, address, phone number)</li>
+      <li>Browsing history or cookies</li>
+      <li>Form inputs, passwords, or authentication tokens</li>
+      <li>Page content beyond the visual screenshot</li>
+      <li>Geolocation, camera, or microphone data</li>
+      <li>Financial or payment information</li>
+      <li>IP addresses or device identifiers</li>
+      <li>Analytics, telemetry, or usage statistics</li>
+    </ul>
+  </div>
+
+  <!-- 5. Data Transmission -->
+  <div class="card">
+    <h2><span class="section-number">5</span>Data Transmission</h2>
+    <div class="highlight-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      None. WebPlix makes zero network requests.
+    </div>
+    <p>The extension does not connect to any external server, does not send data to any third party, does not load remote scripts or resources, does not use analytics or tracking services, and functions fully offline without an internet connection.</p>
+  </div>
+
+  <!-- 6. Permissions -->
+  <div class="card">
+    <h2><span class="section-number">6</span>Permissions and Their Purpose</h2>
+    <table class="perm-table">
+      <tr>
+        <td>activeTab</td>
+        <td>Capture the visible area of the current tab and record the page URL/title as metadata</td>
+      </tr>
+      <tr>
+        <td>storage</td>
+        <td>Save user settings and screenshot history locally in the browser</td>
+      </tr>
+      <tr>
+        <td>downloads</td>
+        <td>Save screenshot files to your computer's Downloads folder</td>
+      </tr>
+      <tr>
+        <td>offscreen</td>
+        <td>Perform image processing (crop, resize, thumbnail generation, format conversion) using an internal canvas</td>
+      </tr>
+      <tr>
+        <td>clipboardWrite</td>
+        <td>Copy screenshots to your clipboard when you click the Copy button</td>
+      </tr>
+      <tr>
+        <td>alarms</td>
+        <td>Schedule background maintenance tasks (storage cleanup)</td>
+      </tr>
+    </table>
+    <p style="margin-top: 14px;">No additional permissions are requested.</p>
+  </div>
+
+  <!-- 7. Data Retention -->
+  <div class="card">
+    <h2><span class="section-number">7</span>Data Retention and Deletion</h2>
+    <ul>
+      <li>Screenshot history is limited to 200 entries and 8 MB of local storage</li>
+      <li>When limits are exceeded, the oldest entries are automatically removed</li>
+      <li>You can delete any individual screenshot from the History panel at any time</li>
+      <li>You can clear all history at once using the "Clear All History" button</li>
+      <li>Uninstalling the extension removes all stored data from your browser</li>
+    </ul>
+  </div>
+
+  <!-- 8. Third-Party Services -->
+  <div class="card">
+    <h2><span class="section-number">8</span>Third-Party Services</h2>
+    <div class="highlight-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      WebPlix uses no third-party services.
+    </div>
+    <p>All code is bundled within the extension. There are no external dependencies, CDN resources, remote APIs, or embedded third-party content.</p>
+  </div>
+
+  <!-- 9. Children's Privacy -->
+  <div class="card">
+    <h2><span class="section-number">9</span>Children's Privacy</h2>
+    <p>WebPlix does not knowingly collect any information from anyone, including children under the age of 13. The extension does not collect personal data from any user.</p>
+  </div>
+
+  <!-- 10. Security -->
+  <div class="card">
+    <h2><span class="section-number">10</span>Security</h2>
+    <p>All data processing happens locally within your browser's sandboxed extension environment. Screenshots are processed using the browser's built-in Canvas API within a secure offscreen document. No data is transmitted over the network, eliminating the risk of data interception.</p>
+  </div>
+
+  <!-- 11. Changes -->
+  <div class="card">
+    <h2><span class="section-number">11</span>Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected in the updated version of the extension. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+</div>
+
+<footer>
+  <strong>WebPlix – Screenshot &amp; Annotate for Chrome</strong><br>
+  Last updated: March 2025 &nbsp;·&nbsp; Zero data collection &nbsp;·&nbsp; 100% local
+</footer>
+
+</body>
+</html>
